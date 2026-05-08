@@ -6,7 +6,7 @@ Answer:
 
 ---
 
-Introduction
+Introduction 
 
 TypeScript-এর একটি powerful feature হলো Generics। Generics ব্যবহার করলে আমরা এমন function বা component তৈরি করতে পারি, যা বিভিন্ন ধরনের data নিয়ে কাজ করতে পারে, কিন্তু তবুও type safety বজায় থাকে। এই লেখায় আমরা দেখবো Generics কীভাবে reusable এবং strictly typed code তৈরি করতে সাহায্য করে।
 
